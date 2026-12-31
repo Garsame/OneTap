@@ -1,0 +1,270 @@
+[
+ {
+  "at": 0.1,
+  "seconds": 3.19,
+  "by": "narrator",
+  "text": "This is Axmed. He keeps his money in EVC Plus."
+ },
+ {
+  "at": 4.3,
+  "seconds": 4.6,
+  "by": "axmed",
+  "text": "I want to send Hodan $20. But she uses a different company, eDahab.",
+  "open": "6876998766646665531179854665422344432578998510001220000000000567743356544466327833320147741443321000245556424531000",
+  "round": "0068731120004122500058870011400642006001223700200000000000000300000000000004600200474000460000000100010000001210004"
+ },
+ {
+  "at": 9.1,
+  "seconds": 1.92,
+  "by": "narrator",
+  "text": "So he opens one app: OneTap."
+ },
+ {
+  "at": 13.3,
+  "seconds": 3.92,
+  "by": "narrator",
+  "text": "It shows every wallet. Hodan uses eDahab, so he taps eDahab."
+ },
+ {
+  "at": 17.5,
+  "seconds": 1.87,
+  "by": "narrator",
+  "text": "He enters her number and the amount."
+ },
+ {
+  "at": 21.1,
+  "seconds": 1.82,
+  "by": "narrator",
+  "text": "The app asks: is it really you?"
+ },
+ {
+  "at": 24.1,
+  "seconds": 3.27,
+  "by": "narrator",
+  "text": "Axmed touches the screen. His phone checks his fingerprint."
+ },
+ {
+  "at": 28.3,
+  "seconds": 2.47,
+  "by": "narrator",
+  "text": "It matches, so the app can send his request."
+ },
+ {
+  "at": 31.6,
+  "seconds": 4.98,
+  "by": "narrator",
+  "text": "The phone sends a short USSD message. It is like a letter. It is not the money."
+ },
+ {
+  "at": 37.0,
+  "seconds": 2.18,
+  "by": "narrator",
+  "text": "The message reaches OneTap in the middle."
+ },
+ {
+  "at": 39.5,
+  "seconds": 5.75,
+  "by": "narrator",
+  "text": "OneTap asks EVC Plus to collect $20.20, and asks eDahab to pay Hodan."
+ },
+ {
+  "at": 45.6,
+  "seconds": 1.14,
+  "by": "narrator",
+  "text": "Now the money moves."
+ },
+ {
+  "at": 48.2,
+  "seconds": 4.78,
+  "by": "narrator",
+  "text": "$20.20 leaves Axmed’s wallet. It stays on the EVC Plus side."
+ },
+ {
+  "at": 53.2,
+  "seconds": 4.14,
+  "by": "narrator",
+  "text": "eDahab pays Hodan $20 from money already there. So it is fast."
+ },
+ {
+  "at": 57.6,
+  "seconds": 2.79,
+  "by": "narrator",
+  "text": "OneTap carries messages. It never holds the money."
+ },
+ {
+  "at": 60.6,
+  "seconds": 2.13,
+  "by": "narrator",
+  "text": "In another city, Hodan’s phone rings."
+ },
+ {
+  "at": 64.6,
+  "seconds": 1.72,
+  "by": "narrator",
+  "text": "She opens her own eDahab app."
+ },
+ {
+  "at": 67.8,
+  "seconds": 2.66,
+  "by": "narrator",
+  "text": "The $20 is there. It came from Axmed."
+ },
+ {
+  "at": 71.1,
+  "seconds": 1.77,
+  "by": "hodan",
+  "text": "It arrived! Thank you, Axmed.",
+  "open": "897886654432110121000000379845764555312100000",
+  "round": "431159500100010000000000044901682123353002000"
+ },
+ {
+  "at": 73.6,
+  "seconds": 2.01,
+  "by": "narrator",
+  "text": "This could join seven Somali wallets."
+ },
+ {
+  "at": 76.1,
+  "seconds": 1.68,
+  "by": "narrator",
+  "text": "EVC Plus, by Hormuud."
+ },
+ {
+  "at": 78.9,
+  "seconds": 1.4,
+  "by": "narrator",
+  "text": "eDahab, by Somtel."
+ },
+ {
+  "at": 81.7,
+  "seconds": 1.23,
+  "by": "narrator",
+  "text": "ZAAD, by Telesom."
+ },
+ {
+  "at": 84.5,
+  "seconds": 1.26,
+  "by": "narrator",
+  "text": "SAHAL, by Golis."
+ },
+ {
+  "at": 87.3,
+  "seconds": 1.89,
+  "by": "narrator",
+  "text": "Premier Wallet, by Premier Bank."
+ },
+ {
+  "at": 90.1,
+  "seconds": 1.29,
+  "by": "narrator",
+  "text": "Jeeb, by Somnet."
+ },
+ {
+  "at": 92.9,
+  "seconds": 1.89,
+  "by": "narrator",
+  "text": "eBesa, by eBesa Limited."
+ },
+ {
+  "at": 96.0,
+  "seconds": 3.21,
+  "by": "narrator",
+  "text": "The dashed lines are proposed. Each company must still agree."
+ },
+ {
+  "at": 100.1,
+  "seconds": 3.37,
+  "by": "axmed",
+  "text": "I am sending $10 to Cabdi. He uses ZAAD.",
+  "open": "6887655548965554322565546777764444313431468851221000000000034345444433358998620000000",
+  "round": "0000330005245107400003690112470400000882322350010000000000000001000200003132210000000"
+ },
+ {
+  "at": 103.7,
+  "seconds": 4.36,
+  "by": "narrator",
+  "text": "OneTap asks EVC Plus to collect $10.20, and ZAAD to pay."
+ },
+ {
+  "at": 108.3,
+  "seconds": 2.65,
+  "by": "narrator",
+  "text": "ZAAD pays Cabdi from money already waiting there."
+ },
+ {
+  "at": 111.3,
+  "seconds": 3.44,
+  "by": "narrator",
+  "text": "Cabdi has $10. This link is proposed, not live."
+ },
+ {
+  "at": 115.1,
+  "seconds": 3.27,
+  "by": "cabdi",
+  "text": "I am sending $15 to Sahra. She uses SAHAL.",
+  "open": "4677764268868962078503786798886676311442257775343100000013445774343225765312320000",
+  "round": "0000060000060070000000058000025200000030000000510000000000000011010000000000355622"
+ },
+ {
+  "at": 118.7,
+  "seconds": 4.14,
+  "by": "narrator",
+  "text": "OneTap asks ZAAD to collect $15.20, and SAHAL to pay."
+ },
+ {
+  "at": 123.3,
+  "seconds": 2.72,
+  "by": "narrator",
+  "text": "SAHAL pays Sahra from money already waiting there."
+ },
+ {
+  "at": 126.3,
+  "seconds": 3.52,
+  "by": "narrator",
+  "text": "Sahra has $15. This link is proposed, not live."
+ },
+ {
+  "at": 130.1,
+  "seconds": 3.35,
+  "by": "hodan",
+  "text": "I am paying $8 to Yuusuf. He uses Premier Wallet.",
+  "open": "898873256787525751155543333322332454321100000000000007999756763026887665444321000000",
+  "round": "040490003454600445522004211000064486003570000000000006473465660005764025751025100000"
+ },
+ {
+  "at": 133.7,
+  "seconds": 4.39,
+  "by": "narrator",
+  "text": "OneTap asks eDahab to collect $8.20, and Premier Wallet to pay."
+ },
+ {
+  "at": 138.3,
+  "seconds": 2.89,
+  "by": "narrator",
+  "text": "Premier Wallet pays Yuusuf from money already waiting there."
+ },
+ {
+  "at": 141.3,
+  "seconds": 3.54,
+  "by": "narrator",
+  "text": "Yuusuf has $8. This link is proposed, not live."
+ },
+ {
+  "at": 145.1,
+  "seconds": 2.37,
+  "by": "narrator",
+  "text": "Different companies. Different cities. One app."
+ },
+ {
+  "at": 149.7,
+  "seconds": 3.76,
+  "by": "narrator",
+  "text": "People send money. The wallets keep the money. OneTap connects them."
+ },
+ {
+  "at": 153.7,
+  "seconds": 4.08,
+  "by": "narrator",
+  "text": "This film is a simulation. No wallet is connected to OneTap today."
+ }
+]
